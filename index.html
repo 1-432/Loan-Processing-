@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loan Processing Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🏦 Bank Loan Processing Dashboard</h1>
+
+    <form id="loanForm" onsubmit="return processLoan(event)">
+      <label>Applicant Name:</label>
+      <input type="text" id="name" required>
+
+      <label>Monthly Salary (KES):</label>
+      <input type="number" id="salary" required>
+
+      <label>Loan Amount (KES):</label>
+      <input type="number" id="amount" required>
+
+      <label>Credit Score (0 - 100):</label>
+      <input type="number" id="creditScore" min="0" max="100" required>
+
+      <button type="submit">Process Loan</button>
+    </form>
+
+    <div id="result" class="result-box"></div>
+
+    <h2>Processed Loans</h2>
+    <table id="loanTable">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Salary</th>
+          <th>Loan Amount</th>
+          <th>Credit Score</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
